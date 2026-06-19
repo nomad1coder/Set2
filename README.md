@@ -3,12 +3,11 @@
 
 **Student Name:** Istemihan Pazarbasi  
 **Student ID:** 67925  
-**Lab 1-3**
 
 ---
 
 ### Overview
-This repo consists of  1 app for the labs: 4, 5 and 6.  
+This repo consists of 1 app for Set 2
 
 The application can be found in the **Releases** section of this repository.
 
