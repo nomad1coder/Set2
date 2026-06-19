@@ -1,5 +1,5 @@
 # Introduction to Mobile Systems  
-## Assignment Set 1
+## Assignment Set 2
 
 **Student Name:** Istemihan Pazarbasi  
 **Student ID:** 67925  
@@ -18,9 +18,9 @@ The application can be found in the **Releases** section of this repository.
 
 ---
 
-## Apps
+## Screenshots
 
-### App 1
+### Screenshot 1
 App's screenshot.  
 
 <p align="center">
@@ -29,7 +29,7 @@ App's screenshot.
 
 ---
 
-### App 2
+### Screenshot 2
 Lamb.java screenshot.  
 
 <p align="center">
@@ -38,7 +38,7 @@ Lamb.java screenshot.
 
 ---
 
-### App 3
+### Screenshot 3
 LampTestRunner.java screenshot.  
 
 <p align="center">
